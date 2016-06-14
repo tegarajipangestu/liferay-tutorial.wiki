@@ -8,7 +8,7 @@ Sebuah tema yang dikembangkan berbasis dari sebuah tema. Jika Anda ingin melakuk
 2. Copy file ```custom.css```, file ```_aul_variables.scss```  ke ```_diff/css```, 
 3. Copy ```init_custom.ftl```, ```navigation.ftl```, and ```portal_normal.ftl``` dari the ```docroot/templates``` directory ke the ```diffs/templates``` directory.
 4. Tambahkan dua baru kode berikut di ```_aul_variables.scss```
-```
+```css
 $bkColor: #FFF; 
 $themeMainColor: #DF5946;
 ```
@@ -20,12 +20,12 @@ Struktur dari halaman tema adalah sebagai berikut :
 
 Pada bagian ini, anda akan melakukan perubahan pada portal_normal.ftl dan navigation.ftl untuk menyesuaikan dengan tutorial-tutorial selanjutnya
 1.	Buka portal_normal.ftl dan temukan ```<body class="${css_class}">```. Ubahlah kode tersebut menjadi kode dibawah ini : 
-```
+```html
 <body class="${css_class} dockbar-split">
 ```
 Kode tersebut akan membuat tema menggunakan dockbar yang tersedia pada tema Liferay Classic
 2.	Hapuslah kode dibawah ini pada file ```portal_normal.ftl```
-```
+```freemarker
 <#if !is_signed_in>
     <a href="${sign_in_url}" data-redirect="${is_login_redirect_
     required?string}" id="sign-in" rel="nofollow">${sign_in_text}</a>
@@ -33,7 +33,7 @@ Kode tersebut akan membuat tema menggunakan dockbar yang tersedia pada tema Life
 ```
 3.	Temukan ```<@liferay.dockbar />``` dan hapus ```<#if is_signed_in>``` dan tag penutupnya ```</#if>```. Hal ini akan membuat dockbar akan muncul ketika user telah login ataupun tidak login
 4.	Masukkan kode dibawah ini sebelum tag ```</div>``` terakhir 
-```
+```freemarker
 <#if the_title != "Reservation">
     <div id="reserveBtnWrapper">
         <span id="reserveBtn">
