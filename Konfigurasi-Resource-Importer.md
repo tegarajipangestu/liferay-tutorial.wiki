@@ -1,4 +1,5 @@
-Untuk melakukan konfigurasi pada file sitemap.json, tahap-tahap yang dapat anda lakukan adalah sebagai berikut : 
+Untuk melakukan konfigurasi pada file sitemap.json, tahap-tahap yang dapat anda lakukan adalah sebagai berikut
+
 1. Hapus folder ```resource-importer``` yang sudah ada di docroot/WEB-INF/src dan copy folder ```resource-importer``` dari file modul training yang didownload di awal ke direktori tersebut
 2. Untuk melakukan reference ke image tersebut, cukup dengan memasukkan ```src= "[$FILE=filename.filetype$]"```
 
