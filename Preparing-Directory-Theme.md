@@ -43,7 +43,7 @@ Kode tersebut akan membuat tema menggunakan dockbar yang tersedia pada tema Life
 </#if>
 ```
 Kode ini akan membuat button reservasi di setiap halaman, kecuali halaman tersebut adalah halaman reservasi
-5. Simpan file portal_normal.ftl
+5. Simpan file ```portal_normal.ftl```
 
 Untuk file navigation.ftl akan dilakukan perubahan. Buka file tersebut dan ubah keseluruhan konten menjadi kode dibawah ini : 
 ```
