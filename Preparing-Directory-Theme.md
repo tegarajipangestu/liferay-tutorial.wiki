@@ -118,9 +118,10 @@ Untuk file navigation.ftl akan dilakukan perubahan. Buka file tersebut dan ubah 
 
 Sekarang saatnya deploy!
 
-1. Jalankan server Tomcat. Terdapat dua acara untuk melakukan instalasi ke server
-a. Untuk Liferay IDE, anda dapat mendrag folder lunar-resort-theme pada window Package Explorer, dan drop ke server yang telah berjalan. Jika proses berhasil, maka log pada console akan memunculkan keterangan bahwa deploy tema berhasil. 
-b. Jika cara sebelumnya tidak berhasil, anda dapat mengakses direktori lunar-resort-theme pada <liferay-sdk>/themes dengan terminal/command prompt dan ketik ant deploy (dengan mode sudo pada linux atau mode administrator pada windows). Jika proses tersebut berhasil maka akan muncul log pada console di Liferay IDE anda
+1. Jalankan server Tomcat. 
+
+Terdapat dua acara untuk melakukan instalasi ke server. Untuk Liferay IDE, anda dapat mendrag folder lunar-resort-theme pada window Package Explorer, dan drop ke server yang telah berjalan. Jika proses berhasil, maka log pada console akan memunculkan keterangan bahwa deploy tema berhasil. 
+
 2. Buka portal dan pilih menu Admin -> Site Administration -> Pages. Pastikan bahwa yang dipilih adalah Public Pages
 3. Pilih Lunar Resort Theme dan klik tombol save
 4. JIka logo tema belum muncul, klik logo di sisi kanan layar, klik browse, dan pilih lunar-resort-logo.png. Kemudian klik tombol save
