@@ -46,7 +46,7 @@ Kode ini akan membuat button reservasi di setiap halaman, kecuali halaman terseb
 5. Simpan file ```portal_normal.ftl```
 
 Untuk file navigation.ftl akan dilakukan perubahan. Buka file tersebut dan ubah keseluruhan konten menjadi kode dibawah ini : 
-```
+```freemarker
 <nav class="${nav_css_class}" id="navigation" role="navigation">
     <ul aria-label="<@liferay.language key="site-pages" />" 
     role="menubar">
